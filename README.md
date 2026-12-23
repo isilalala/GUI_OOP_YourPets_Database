@@ -32,3 +32,8 @@ Dari folder root project:
 ```powershell
 javac -cp ".;lib\mysql-connector-j-26.10.0.jar" dao\*.java *.java
 java -cp ".;lib\mysql-connector-j-26.10.0.jar" Main
+
+## Screenshot
+<img width="810" height="1080" alt="Screenshot 2026-12-23 155852" src="https://github.com/user-attachments/assets/48cca37a-edc4-4f78-b0f9-f5e84edffdf5" />
+<img width="1171" height="803" alt="Screenshot 2026-12-23 155816" src="https://github.com/user-attachments/assets/a8059ea9-e1f8-4c22-8e37-72d830e35637" />
+
